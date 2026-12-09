@@ -2,7 +2,7 @@
 
 // Geben Sie hier die Definition der Funktion f an
 
-int times2(double d)
+double times2(double d)
 {
 	return 2*d;
 }
