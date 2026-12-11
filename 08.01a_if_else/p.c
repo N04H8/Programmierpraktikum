@@ -7,8 +7,9 @@ int main()
 	printf("a: ");
 	scanf("%d", &a);
 
-
-
-
+	if(a < 0)
+		printf("a ist kleiner Null\n");
+	else
+		printf("a ist größer Null\n");
 
 }

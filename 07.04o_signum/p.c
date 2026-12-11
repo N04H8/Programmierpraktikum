@@ -2,8 +2,9 @@
 
 int sign(int a)
 {
+	int s = a > 0 ? 1:a;
 
-
+	return s < 0 ? -1 : s;
 }
 
 int main()
