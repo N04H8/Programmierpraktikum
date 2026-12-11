@@ -12,6 +12,7 @@ int main()
 
 	// Hier Code eingeben
 
+	c = a % b;
 
 	printf("c: %d\n", c);
 }

@@ -9,6 +9,7 @@ int main()
 
 	// Hier scanf-Aufruf angeben
 
+	scanf("%d%d %49[^\n]s", & monat, & tag, name);
 	
 	printf("Monat:     %d\n", monat);
 	printf("Tag:       %d\n", tag);
