@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 // Hier Vorwärts-Deklaration einfügen
-
+int wert_verdoppeln(int a);
 
 int main()
 {

@@ -2,19 +2,26 @@
 
 // Makro wert_verdoppeln(x) mit _Generic-Ausdruck
 
-
-
+#define wert_verdoppeln(x) _Generic ( (x), \
+	int: wert_verdoppeln_int, 			\
+	double: wert_verdoppeln_double 	\
+	)(x)
 
 
 // Funktion zum Verdoppeln von Integer-Werten
 
-
-
+int wert_verdoppeln_int(int a)
+{
+	return 2*a;
+}
 
 
 // Funktion zum Verdoppeln von Double-Werten
 
-
+double wert_verdoppeln_double(double a)
+{
+	return 2*a;
+}
 
 
 
