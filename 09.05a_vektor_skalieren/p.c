@@ -17,7 +17,7 @@ int read_vector(double *v)
 
 }
 
-void scale_vector(double v[], int n, int s)
+void scale_vector(double v[], int n, double s)
 {
 
 
