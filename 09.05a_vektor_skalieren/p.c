@@ -33,10 +33,16 @@ void print_vector(double *v, int n)
 
 	int i;
 
-	for(i = n; i < n; i++)
+	printf("[");
+
+	for(i = 0; i < n; i++)
 	{
-		printf("%lf", v[i]);
+		printf("%.2f", v[i]);
 	}
+
+	print("%.2f]", v[i]);
+
+	printf("\n");
 }
 
 int main()
@@ -48,7 +54,7 @@ int main()
 
 	// Funktion "read_vector" aufrufen
 
-	read_vector(v);
+	n = read_vector(v);
 
 	printf("Skalierungsfaktor: ");
 	scanf("%lf", &s);
