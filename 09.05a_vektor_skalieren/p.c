@@ -40,7 +40,7 @@ void print_vector(double *v, int n)
 		printf("%.2f", v[i]);
 	}
 
-	print("%.2f]", v[i]);
+	printf("%.2f]", v[i]);
 
 	printf("\n");
 }
