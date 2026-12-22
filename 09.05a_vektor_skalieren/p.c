@@ -3,7 +3,7 @@
 
 int read_vector(double *v)
 {
-	// Bis zu 100 Elemente in a einlesen
+	// Bis zu 100 Elemente in v einlesen
 
 
 
@@ -17,7 +17,7 @@ int read_vector(double *v)
 
 }
 
-void scale_vector(double v[], int n, int s)
+void scale_vector(double v[], int n, double s)
 {
 
 
