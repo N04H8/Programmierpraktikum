@@ -4,17 +4,17 @@
 int read_vector(double *v)
 {
 	// Bis zu 100 Elemente in a einlesen
-	int i;
 
-	for(int i = 0; i < 100; i++)
-	{
-		printf("v%d: ", i);
-		scanf("%lf", &v[i]);
-		
-	if(v[i] == 0) break;
-	}
 
-	return i;
+
+
+
+
+
+
+
+
+
 }
 
 void scale_vector(double v[], int n, double s)
